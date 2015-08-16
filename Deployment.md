@@ -1,5 +1,3 @@
-# Deployment
-
 Install [Docker](https://www.docker.com/) as well as [Docker-Compose](https://docs.docker.com/compose/install/). Checkout the repository and run `docker-compose up -d web`. The service is looking automatically for a MongoDB Container named "probr_mongodb_1" (see: [probr-core](https://github.com/probr/probr-core)). It currently won't launch unless this container is running.
 
 ## Docker
